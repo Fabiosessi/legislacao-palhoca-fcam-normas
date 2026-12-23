@@ -3,7 +3,7 @@
 - **Ementa:** Dispõe sobre a fabricação, comércio, transporte, manuseio e uso de fogos de artifício de estampido ou de qualquer outro artefato que produza estampidos no Município de Palhoça, e dá outras providências
 - **Data do ato:** 2023-09-28
 - **Publicação no DOM/SC:** 2023-10-04
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Sem revogação localizada (não confirmado); art. 2º revogado pela Lei 5.353/2023
 - **Tema:** Saneamento, resíduos e poluição
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/5191354
 - **Arquivo original:** [2023-10-04_LEI-5348-2023_fogos-de-estampido.pdf](2023-10-04_LEI-5348-2023_fogos-de-estampido.pdf)

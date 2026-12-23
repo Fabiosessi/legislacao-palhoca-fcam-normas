@@ -3,7 +3,7 @@
 - **Ementa:** REGULAMENTA. Regulamenta os procedimentos necessários para fins de expedição da Licença Municipal para Extração Mineral a serem expedidas pela FCAM - Fundação Cambirela do Meio Ambiente e dá outras providências
 - **Data do ato:** 2011-09-05
 - **Publicação no DOM/SC:** 2011-09-19
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Sem revogação localizada (não confirmado); art. 5º revogado pelo Decreto 3.674/2025
 - **Tema:** Licenciamento e documentos ambientais
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/160222
 - **Arquivo original:** [2011-09-19_DEC-1305-2011_licenca-municipal-extracao-mineral.doc](2011-09-19_DEC-1305-2011_licenca-municipal-extracao-mineral.doc)

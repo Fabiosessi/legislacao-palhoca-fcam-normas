@@ -3,7 +3,7 @@
 - **Ementa:** DOCUMENTOS OFICIAIS. Estabelece regras acerca de documentos e procedimentos da Secretaria Municipal da Fazenda
 - **Data do ato:** 2017-02-06
 - **Publicação no DOM/SC:** 2017-04-11
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Revogado pelo Decreto 2.748/2021
 - **Tema:** Licenciamento e documentos ambientais
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/1232883
 - **Arquivo original:** [2017-04-11_DEC-2119-2017_assinatura-documentos-fcam.doc](2017-04-11_DEC-2119-2017_assinatura-documentos-fcam.doc)

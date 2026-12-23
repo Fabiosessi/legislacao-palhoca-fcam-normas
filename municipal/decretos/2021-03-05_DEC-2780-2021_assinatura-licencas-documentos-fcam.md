@@ -3,7 +3,7 @@
 - **Ementa:** DOCUMENTOS OFICIAIS. Estabelece regras acerca de documentos e procedimentos da Secretaria Municipal da Fazenda
 - **Data do ato:** 2021-03-04
 - **Publicação no DOM/SC:** 2021-03-05
-- **Situação:** Sem revogação localizada (não confirmado); alterado pelo Decreto 2.959/2022
+- **Situação:** Revogado pelo Decreto 3.703/2025
 - **Tema:** Licenciamento e documentos ambientais
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/2900797
 - **Arquivo original:** [2021-03-05_DEC-2780-2021_assinatura-licencas-documentos-fcam.doc](2021-03-05_DEC-2780-2021_assinatura-licencas-documentos-fcam.doc)

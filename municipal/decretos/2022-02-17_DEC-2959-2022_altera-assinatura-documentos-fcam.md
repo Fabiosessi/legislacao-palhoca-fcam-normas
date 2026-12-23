@@ -3,7 +3,7 @@
 - **Ementa:** DOCUMENTOS OFICIAIS. FCAM. Altera a redação do artigo 3° do Decreto n° 2.780 de 04 de março de 2021
 - **Data do ato:** 2022-02-11
 - **Publicação no DOM/SC:** 2022-02-17
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Alterava o Decreto 2.780/2021, revogado pelo Decreto 3.703/2025
 - **Tema:** Licenciamento e documentos ambientais
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/3624926
 - **Arquivo original:** não copiado aqui; use o link da fonte acima

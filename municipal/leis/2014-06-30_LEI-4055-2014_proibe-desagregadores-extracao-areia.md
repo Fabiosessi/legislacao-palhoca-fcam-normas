@@ -3,7 +3,7 @@
 - **Ementa:** PROÍBE A UTILIZAÇÃO DE DESAGREGADORES NA EXTRAÇÃO DE AREIA E DÁ OUTRAS PROVIDÊNCIAS
 - **Data do ato:** 2014-06-27
 - **Publicação no DOM/SC:** 2014-06-30
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Sem revogação localizada (não confirmado); art. 1º alterado pela Lei 4.198/2015
 - **Tema:** Licenciamento e documentos ambientais
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/525305
 - **Arquivo original:** [2014-06-30_LEI-4055-2014_proibe-desagregadores-extracao-areia.doc](2014-06-30_LEI-4055-2014_proibe-desagregadores-extracao-areia.doc)
