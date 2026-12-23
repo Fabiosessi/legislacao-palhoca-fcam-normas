@@ -3,7 +3,7 @@
 - **Ementa:** REFORMA ADMINISTRATIVA. Altera a Lei Complementar nº 235, de 22 de dezembro de 2016 e suas alterações posteriores, bem como a Lei Complementar nº 096 e 097, de 15 de dezembro de 2010 e dá outras providências
 - **Data do ato:** 2025-01-29
 - **Publicação no DOM/SC:** 2025-01-30
-- **Situação:** Revogação parcial localizada (cargo criado pelo art. 70 extinto pela LC 412/2026)
+- **Situação:** Revogação parcial localizada (cargo criado pelo art. 70 extinto pela LC 412/2026); cargo do art. 48 transformado pela LC 421/2026 a partir de 01/01/2027
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/6831606
 - **Arquivo original:** [2025-01-30_LC-384-2025_reforma-administrativa-2025.pdf](2025-01-30_LC-384-2025_reforma-administrativa-2025.pdf)
