@@ -1,6 +1,6 @@
 # Legislação ambiental de Palhoça/SC
 
-Coletânea de 282 normas municipais ligadas à Fundação Cambirela de Meio Ambiente (FCAM), de Palhoça/SC, com
+Coletânea de 298 normas municipais ligadas à Fundação Cambirela de Meio Ambiente (FCAM), de Palhoça/SC, com
 listas de normas estaduais e federais relacionadas. Levantamento feito em 22/12/2026.
 
 **Esta não é uma publicação oficial.** Confira sempre a publicação oficial antes de usar uma norma.
@@ -33,7 +33,7 @@ A mesma norma pode ter até três arquivos. O final do nome diz o que cada um é
 | `_convertido.pdf` | Cópia em PDF que fizemos do arquivo do Word. **Não é o documento oficial** | Sim |
 | `.doc`, `.docx` | Arquivo do Word publicado | Não, só baixa |
 
-Em 140 normas o arquivo original não foi copiado, porque traz dados pessoais ou veio de site privado. Nesses casos, use o
+Em 156 normas o arquivo original não foi copiado, porque traz dados pessoais ou veio de site privado. Nesses casos, use o
 texto e o link da fonte.
 
 ## Fontes
