@@ -3,7 +3,7 @@
 - **Ementa:** INSTITUI O REGIME DE SOBREAVISO NO ÂMBITO DA AUDITORIA FISCAL DO MUNICÍPIO DE PALHOÇA E DÁ OUTRAS PROVIDÊNCIAS
 - **Data do ato:** 2025-05-27
 - **Publicação no DOM/SC:** 2025-07-10
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Sem revogação localizada (não confirmado); alterado pelo Decreto 3.735/2025
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/7390423
 - **Arquivo original:** [2025-07-10_DEC-3673-2025_sobreaviso-auditoria-fiscal.pdf](2025-07-10_DEC-3673-2025_sobreaviso-auditoria-fiscal.pdf)
