@@ -3,7 +3,7 @@
 - **Ementa:** REFORMA ADMINISTRATIVA. Estabelece alteração na estrutura administrativa (transfere cargo para FCAM)
 - **Data do ato:** 2017-01-30
 - **Publicação no DOM/SC:** 2017-02-13
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Transferências desfeitas pelo Decreto 2.742/2021
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/1179479
 - **Arquivo original:** [2017-02-13_DEC-2114-2017_transfere-cargo-para-fcam.doc](2017-02-13_DEC-2114-2017_transfere-cargo-para-fcam.doc)

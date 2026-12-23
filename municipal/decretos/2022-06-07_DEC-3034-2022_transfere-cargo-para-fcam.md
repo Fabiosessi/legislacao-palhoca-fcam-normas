@@ -3,7 +3,7 @@
 - **Ementa:** REFORMA ADMINISTRATIVA. Estabelece alteração na estrutura administrativa (transfere cargo para FCAM)
 - **Data do ato:** 2022-06-03
 - **Publicação no DOM/SC:** 2022-06-07
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Transferências desfeitas pelo Decreto 3.555/2025
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/3958090
 - **Arquivo original:** não copiado aqui; use o link da fonte acima

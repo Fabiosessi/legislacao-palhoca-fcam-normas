@@ -3,7 +3,7 @@
 - **Ementa:** REFORMA ADMINISTRATIVA. Estabelece alteração na estrutura administrativa (transfere gerente geral para FCAM)
 - **Data do ato:** 2017-03-06
 - **Publicação no DOM/SC:** 2017-03-10
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Transferências desfeitas pelo Decreto 2.742/2021
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/1203128
 - **Arquivo original:** [2017-03-10_DEC-2133-2017_transfere-gerente-geral-para-fcam.doc](2017-03-10_DEC-2133-2017_transfere-gerente-geral-para-fcam.doc)

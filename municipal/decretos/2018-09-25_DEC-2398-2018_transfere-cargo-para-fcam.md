@@ -3,7 +3,7 @@
 - **Ementa:** REFORMA ADMINISTRATIVA. Estabelece alteração na estrutura administrativa (transfere cargo para FCAM)
 - **Data do ato:** 2018-09-12
 - **Publicação no DOM/SC:** 2018-09-25
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Transferências desfeitas pelo Decreto 2.742/2021
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/1755361
 - **Arquivo original:** [2018-09-25_DEC-2398-2018_transfere-cargo-para-fcam.doc](2018-09-25_DEC-2398-2018_transfere-cargo-para-fcam.doc)

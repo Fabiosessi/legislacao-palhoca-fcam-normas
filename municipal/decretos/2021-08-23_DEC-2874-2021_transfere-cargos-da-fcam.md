@@ -3,7 +3,7 @@
 - **Ementa:** REFORMA ADMINISTRATIVA. Estabelece alteração na estrutura administrativa (transfere cargos da FCAM)
 - **Data do ato:** 2021-08-17
 - **Publicação no DOM/SC:** 2021-08-23
-- **Situação:** Sem revogação localizada (não confirmado)
+- **Situação:** Transferências desfeitas pelo Decreto 3.555/2025
 - **Tema:** Organização e cargos
 - **Fonte oficial:** https://diariomunicipal.sc.gov.br/atos/3233046
 - **Arquivo original:** [2021-08-23_DEC-2874-2021_transfere-cargos-da-fcam.doc](2021-08-23_DEC-2874-2021_transfere-cargos-da-fcam.doc)
